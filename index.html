@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rubbish Raccoons | Junk Removal Pittsburgh</title>
+
+<style>
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #f9fafb;
+  color: #333;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1581578731548-c64695cc6952');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero a {
+  background: #22c55e;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* NAV */
+nav {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+/* SECTIONS */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* PRICING */
+.price-box {
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  background: #f1f5f9;
+}
+
+/* FORM */
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>🦝 Rubbish Raccoons</h1>
+  <p>We dig through the mess so you don’t</p>
+  <a href="#book">Book Now</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#about">About</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#book">Book</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <div class="card">
+    <p>
+      Rubbish Raccoons provides fast, reliable, and eco-friendly junk removal across Pittsburgh.
+      We remove furniture, appliances, debris, and more—quickly and affordably.
+    </p>
+    <p>
+      No hidden fees. No hassle. Just a clean space.
+    </p>
+    <p>
+      We're a team of driven college students focused on delivering high-quality service
+      while building something bigger.
+    </p>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="price-box">
+      <h3>Minimum</h3>
+      <p>$75 – $150</p>
+      <small>Curbside pickup</small>
+    </div>
+    <div class="price-box">
+      <h3>1/4 Truck</h3>
+      <p>$150 – $300</p>
+    </div>
+    <div class="price-box">
+      <h3>1/2 Truck</h3>
+      <p>$300 – $600</p>
+    </div>
+    <div class="price-box">
+      <h3>Full Truck</h3>
+      <p>$600 – $900+</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book">
+  <h2>Book an Appointment</h2>
+  <div class="card">
+    <form action="mailto:rubbishraccons@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Full Name" required>
+      <input type="tel" name="Phone" placeholder="Phone Number" required>
+      <input type="email" name="Email" placeholder="Email Address" required>
+      <textarea name="Details" placeholder="Describe what you need removed..." required></textarea>
+      <button type="submit">Request Appointment</button>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p><strong>Phone:</strong> 412-592-7436</p>
+    <p><strong>Email:</strong> rubbishraccons@gmail.com</p>
+    <p><strong>Location:</strong> Pittsburgh, PA</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Rubbish Raccoons | Pittsburgh Junk Removal</p>
+</footer>
+
+</body>
